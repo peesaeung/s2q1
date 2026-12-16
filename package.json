@@ -44,5 +44,8 @@
     "ts-node": "~10.9.2",
     "tslint": "~6.1.0",
     "typescript": "~7.0.2"
+  },
+  "overrides": {
+    "http-proxy-middleware": "4.2.2"
   }
 }
